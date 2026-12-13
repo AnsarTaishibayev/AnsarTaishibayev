@@ -35,7 +35,6 @@ and quantitative trading.
 ![C](https://img.shields.io/badge/C-681B35?style=for-the-badge&logo=c&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-681B35?style=for-the-badge&logo=rust&logoColor=white)
 ![R](https://img.shields.io/badge/R-681B35?style=for-the-badge&logo=r&logoColor=white)
-![Java](https://img.shields.io/badge/Java-681B35?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-681B35?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-681B35?style=for-the-badge&logo=linux&logoColor=white)
 
