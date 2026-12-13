@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ansar Taishibayev — Mathematics and Computer Science</title>
+  <desc id="desc">Dark navy banner with a mathematical grid and probability curves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080f1d"/>
+      <stop offset="1" stop-color="#142c46"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#82b5e2" stroke-width="1" opacity=".09"/>
+    </pattern>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#51c5ca" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#70b8ff" stop-opacity=".85"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <g fill="none" stroke="#82b5e2" opacity=".2">
+      <path d="M800 35V252H1160"/>
+      <path d="M800 80H1160M800 123H1160M800 166H1160M800 209H1160" stroke-dasharray="3 6"/>
+    </g>
+    <path d="M800 252C846 252 870 239 892 206S930 103 974 103S1034 175 1060 214S1110 251 1160 252L1160 252Z" fill="#4e9fd8" opacity=".10"/>
+    <path d="M800 252C846 252 870 239 892 206S930 103 974 103S1034 175 1060 214S1110 251 1160 252" stroke="#70b8ff" stroke-width="3" fill="none"/>
+    <path d="M800 232C846 244 881 217 910 181S970 143 1005 185S1084 241 1160 222" stroke="url(#curve)" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+    <g font-family="Menlo,Consolas,monospace" font-size="15" fill="#93b4d0">
+      <text x="813" y="57">E[X] = Σ x · P(X = x)</text>
+      <text x="1000" y="278" font-size="12" opacity=".7">PROBABILITY / 01</text>
+    </g>
+    <rect x="60" y="43" width="38" height="3" rx="1.5" fill="#64d8cf"/>
+    <text x="110" y="49" fill="#91c6d3" font-family="Menlo,Consolas,monospace" font-size="15" letter-spacing="2">GRINNELL COLLEGE / 2029</text>
+    <text x="60" y="124" fill="#f1f6fc" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="700">Ansar Taishibayev</text>
+    <text x="62" y="165" fill="#b9d7f2" font-family="Arial,Helvetica,sans-serif" font-size="25">Mathematics &amp; Computer Science</text>
+    <path d="M62 190H715" stroke="#83b3e0" opacity=".25"/>
+    <text x="62" y="222" fill="#a7b9cc" font-family="Arial,Helvetica,sans-serif" font-size="19">Probability · Algorithms · Game Theory · Quantitative Finance</text>
+    <text x="62" y="263" fill="#64d8cf" font-family="Menlo,Consolas,monospace" font-size="13" letter-spacing="1.5">BUILD / TEST / LEARN</text>
+  </g>
+</svg>
