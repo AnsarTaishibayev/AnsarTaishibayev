@@ -1,44 +1,35 @@
 
-<p align="center">
-  <img src="./glazboga.jpg" width="180" />
-</p>
+<table>
+<tr>
+<td width="30%">
+  <img src="./glazboga.jpg" width="220" alt="Geometric artwork">
+</td>
+<td width="70%">
 
-<h1 align="center">Ansar Taishibayev</h1>
+# Ansar Taishibayev
 
-<p align="center">
-  Mathematics & Computer Science<br>
-  Grinnell College · Class of 2029
-</p>
+**Mathematics & Computer Science**
 
-<p align="center">
-  Probability · Game Theory · Quantitative Finance
-</p>
+Grinnell College · Class of 2029
 
----
+`Probability` `Algorithms` `Quantitative Finance`
 
-<img align="right" src="./anime.jpg" width="210" />
+</td>
+</tr>
+</table>
 
-### About Me
+### 01 — About Me
 
-Math and CS student interested in probability,
-algorithms and quantitative trading.
+Math & CS student interested in probability, game theory,
+and quantitative trading.
 
+- Originally from Almaty, Kazakhstan
 - President of Grinnell Math Club
 - Mathematics and Computer Science Tutor
-- From Almaty, Kazakhstan
-
-### Currently Exploring
-
-- Stochastic processes
-- Game theory
-- Quantitative finance
-- Abstract algebra
-
-<br clear="all" />
 
 ---
 
-### Technologies
+### 02 — Technical Toolkit
 
 ![Python](https://img.shields.io/badge/Python-681B35?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-681B35?style=for-the-badge&logo=c&logoColor=white)
@@ -50,13 +41,44 @@ algorithms and quantitative trading.
 
 ---
 
-### Selected Projects
+### 03 — Selected Projects
 
-| Project | Description |
-|---|---|
-| Adaptive Poker AI | Monte Carlo, Bayesian inference and EV optimization |
-| Arbitrage Bot | Polymarket and Kalshi market analysis |
-| Lightcycle | Game development |
+#### Adaptive Poker AI
+
+Heads-up no-limit Texas Hold'em agent using Monte Carlo
+simulation, Bayesian inference and expected value optimization.
+
+| Benchmark hands | Automated tests | Strategy generations |
+|:---:|:---:|:---:|
+| 50,300 | 146 | 5 |
+
+`Python` `Probability` `Game Theory`
+
+*Private repository*
+
+#### Prediction Market Arbitrage
+
+Cross-platform market matching and price discrepancy
+detection between Polymarket and Kalshi.
+
+`Python` `Asyncio` `APIs`
+
+#### Lightcycle
+
+A two-player, TRON-inspired terminal game built in C,
+featuring real-time movement, collision detection,
+persistent trails and non-blocking keyboard input.
+
+`C` `ncurses` `Systems Programming`
+
+---
+
+### 04 — Currently Exploring
+
+- Stochastic processes
+- Quantitative trading
+- Game theory
+- Abstract algebra
 
 ---
 
@@ -64,12 +86,3 @@ algorithms and quantitative trading.
   <i>Always curious about the mathematics behind things.</i>
 </p>
 
-</p>
-
-### Currently exploring
-
-Stochastic processes · Quantitative finance · Game theory · Abstract algebra · Algorithm design
-
----
-
-<p align="center"><sub>Grinnell College · Class of 2029</sub></p>
