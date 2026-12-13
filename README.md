@@ -1,34 +1,69 @@
+
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Ansar Taishibayev — Mathematics and Computer Science, Grinnell College '29" width="100%" />
+  <img src="./glazboga.jpg" width="180" />
+</p>
+
+<h1 align="center">Ansar Taishibayev</h1>
+
+<p align="center">
+  Mathematics & Computer Science<br>
+  Grinnell College · Class of 2029
 </p>
 
 <p align="center">
-  <a href="https://github.com/AnsarTaishibayev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ansar-taishibayev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-172B40?style=flat-square" /></a>
+  Probability · Game Theory · Quantitative Finance
 </p>
 
-### About me
+---
 
-I'm a Math and CS student at Grinnell College interested in probability, quantitative trading, and the mathematics behind decision-making under uncertainty. I also serve as president of the Grinnell Math Club and tutor mathematics and computer science.
+<img align="right" src="./anime.jpg" width="210" />
 
-### Selected projects
+### About Me
 
-| Project | What I built | Tools |
-| :--- | :--- | :--- |
-| **Adaptive Poker AI** | Heads-up Hold'em agent with Bayesian range inference, Monte Carlo equity and EV-based decisions. Five strategy generations, 50,300 checkpoint-backed benchmark hands and 146 tests. *Private during competition preparation.* | Python · Probability · Game theory |
-| **Prediction Market Arbitrage** | Market matching and cross-platform price discrepancy detection across Polymarket and Kalshi. | Python · Asyncio · APIs |
-| **Lightcycle** | Game development project. | Game development |
+Math and CS student interested in probability,
+algorithms and quantitative trading.
 
-### Technical toolkit
+- President of Grinnell Math Club
+- Mathematics and Computer Science Tutor
+- From Almaty, Kazakhstan
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-172B40?style=flat-square&amp;logo=python&amp;logoColor=9BCBFF" />
-  <img alt="C" src="https://img.shields.io/badge/C-172B40?style=flat-square&amp;logo=c&amp;logoColor=9BCBFF" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-172B40?style=flat-square&amp;logo=rust&amp;logoColor=9BCBFF" />
-  <img alt="R" src="https://img.shields.io/badge/R-172B40?style=flat-square&amp;logo=r&amp;logoColor=9BCBFF" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-172B40?style=flat-square&amp;logo=openjdk&amp;logoColor=9BCBFF" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-172B40?style=flat-square&amp;logo=git&amp;logoColor=9BCBFF" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-172B40?style=flat-square&amp;logo=linux&amp;logoColor=9BCBFF" />
+### Currently Exploring
+
+- Stochastic processes
+- Game theory
+- Quantitative finance
+- Abstract algebra
+
+<br clear="all" />
+
+---
+
+### Technologies
+
+![Python](https://img.shields.io/badge/Python-681B35?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-681B35?style=for-the-badge&logo=c&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-681B35?style=for-the-badge&logo=rust&logoColor=white)
+![R](https://img.shields.io/badge/R-681B35?style=for-the-badge&logo=r&logoColor=white)
+![Java](https://img.shields.io/badge/Java-681B35?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-681B35?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-681B35?style=for-the-badge&logo=linux&logoColor=white)
+
+---
+
+### Selected Projects
+
+| Project | Description |
+|---|---|
+| Adaptive Poker AI | Monte Carlo, Bayesian inference and EV optimization |
+| Arbitrage Bot | Polymarket and Kalshi market analysis |
+| Lightcycle | Game development |
+
+---
+
+<p align="center">
+  <i>Always curious about the mathematics behind things.</i>
+</p>
+
 </p>
 
 ### Currently exploring
