@@ -8,7 +8,10 @@ I'm a Mathematics and Computer Science student at Grinnell College.
 **Tools & Frameworks:** Git, GitHub, Linux
 
 ### 🚀 Projects
-Nothing yet
+Lightcycle
+Arbitrage-bot
+Poker-bot
+In process of doing smthg else
 
 ### 📚 Currently Exploring
 My life
