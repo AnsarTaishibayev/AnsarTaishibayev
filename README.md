@@ -62,6 +62,16 @@ detection between Polymarket and Kalshi.
 
 `Python` `Asyncio` `APIs`
 
+#### Dungeon Survival
+
+A real-time dungeon survival game built in C using SDL2,
+featuring progressive enemy waves, directional shooting,
+collision detection, health management and original pixel artwork.
+
+Enemy arrays are dynamically allocated as the difficulty increases.
+
+`C` `SDL2` `Dynamic Memory` `Game Development`
+
 #### Lightcycle
 
 A two-player, TRON-inspired terminal game built in C,
